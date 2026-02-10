@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vikram Devmare | Python Developer & Data Analyst Portfolio" />
+  <meta name="keywords" content="Python, Data Analyst, Portfolio, SQL, Pandas, Excel" />
+  <title>VIKRAM SURESH DEVMARE | Portfolio</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+
+    body {
+      background: radial-gradient(circle at top, #1e293b, #020617);
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
+
+    /* HERO */
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(135deg, #2563eb, #22d3ee);
+      animation: fadeIn 1.5s ease;
+    }
+
+    .profile-img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid white;
+      margin-bottom: 20px;
+      transition: transform 0.4s ease;
+    }
+
+    .profile-img:hover { transform: scale(1.08); }
+
+    header h1 { font-size: 3.2rem; letter-spacing: 1px; }
+    header p { font-size: 1.3rem; opacity: 0.95; margin-bottom: 25px; }
+
+    .btn {
+      padding: 12px 28px;
+      background: #020617;
+      color: #22d3ee;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover { background: #22d3ee; color: #020617; }
+
+    section { max-width: 1000px; margin: auto; padding: 70px 20px; }
+
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 30px;
+      text-align: center;
+      color: #38bdf8;
+    }
+
+    .card {
+      background: rgba(2,6,23,0.9);
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+      animation: slideUp 1s ease;
+    }
+
+    /* SKILLS */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 15px;
+    }
+
+    .skill {
+      padding: 15px;
+      background: #020617;
+      border-radius: 12px;
+      text-align: center;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .skill:hover { transform: translateY(-6px); background: #0f172a; }
+
+    /* PROJECTS */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .project {
+      background: #020617;
+      padding: 25px;
+      border-radius: 16px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .project:hover { transform: translateY(-10px); box-shadow: 0 30px 60px rgba(0,0,0,0.7); }
+
+    /* CONTACT */
+    .contact p, .contact a {
+      text-align: center;
+      color: #e5e7eb;
+      margin-bottom: 10px;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #020617;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2.4rem; }
+      header p { font-size: 1.1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="profile.jpg" alt="Vikram Devmare" class="profile-img" />
+  <h1>Vikram Devmare</h1>
+  <p>Python Developer • Data Analyst</p>
+  <a href="#contact" class="btn">Hire Me</a>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      I am a passionate Python Developer and Data Analyst focused on transforming raw data into meaningful
+      insights. I enjoy solving real-world problems using Python, SQL, and data visualization tools. I am
+      continuously improving my skills through hands-on projects and self-learning. My goal is to work on
+      impactful projects and grow as a data-driven professional.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">Python</div>
+    <div class="skill">SQL</div>
+    <div class="skill">Pandas</div>
+    <div class="skill">Excel</div>
+    <div class="skill">Machine Learning</div>
+    <div class="skill">Artificial Intelligence</div>
+    <div class="skill">NumPy</div>
+    <div class="skill">Data Visualization</div>
+    <div class="skill">HTML &amp; CSS</div>
+    <div class="skill">Git &amp; GitHub</div>
+  </div>
+</section>
+
+<section>
+  <h2>Data Analysis Projects</h2>
+  <div class="projects">
+    <div class="project">
+      <h3>Sales Performance Analysis</h3>
+      <p>Analyzed sales data using Python & Pandas to identify trends, KPIs, and top-performing products.</p>
+    </div>
+    <div class="project">
+      <h3>Customer Segmentation</h3>
+      <p>Performed EDA and customer segmentation using Python, Excel, and SQL for better business insights.</p>
+    </div>
+    <div class="project">
+      <h3>COVID‑19 Data Dashboard</h3>
+      <p>Visualized global COVID‑19 data to track cases, recovery rates, and trends.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card contact">
+    <p>Email: vikramdevmare637@gmail.com</p>
+    <p>Phone: +91 9373484793</p>
+    <p><a href="https://github.com/Kwowoeirbsoakwnwlwksbdnsl" target="_blank">GitHub</a></p>
+    <p><a href="https://www.linkedin.com/in/vikram-devmare-118952221" target="_blank">LinkedIn</a></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Vikram Devmare. Crafted with ❤️</p>
+</footer>
+
+</body>
+</html>
